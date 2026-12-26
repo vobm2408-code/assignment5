@@ -30,7 +30,7 @@ stage("Push image to Docker Hub"){
 
 stage("Update image to minikube"){
                         steps{
-			sh 'kubectl set image deployment assignment5 httpd=bdakadamat/assignment5:${BUILD_NUMBER}'
+			sh 'kubectl set image deployment assignment5 assignment5=bdakadamat/assignment5:${BUILD_NUMBER}'
 
 }
 }
